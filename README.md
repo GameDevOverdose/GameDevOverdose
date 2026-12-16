@@ -1,7 +1,7 @@
 # Hey, I'm Ayush 👋
 
 **Game Writer, Director & Designer** studying Game Programming at LaSalle College Vancouver.
-I like building games from the engine up, from ECS engines in C++ to mobile apps and AI experiments.
+I like building games, from ECS engines in C++ to mobile apps and AI experiments.
 
 [![Itch.io](https://img.shields.io/badge/itch.io-%23FF0B34.svg?logo=Itch.io&logoColor=white)](https://gamedevoverdose.itch.io/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://ca.linkedin.com/in/ayush-vaibhav-goyal-aa17952b6)
