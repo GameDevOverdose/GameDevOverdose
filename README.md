@@ -8,7 +8,7 @@ I like building games from the engine up, from ECS engines in C++ to mobile apps
 
 ## 🛠️ Tools & Languages
 
-[![Skills](https://skillicons.dev/icons?i=cpp,cs,kotlin,python,unity,unreal,visualstudio,androidstudio,git,github)](https://skillicons.dev)
+[![Skills](https://skillicons.dev/icons?i=cpp,cs,python,unity,unreal,kotlin,visualstudio,androidstudio,git,github)](https://skillicons.dev)
 
 ## 🎮 Featured Projects
 
